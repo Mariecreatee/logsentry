@@ -77,6 +77,18 @@ Flagged IPs: ['192.168.1.210']
 
 ![LogSentry output flagging 192.168.1.210](logsentry_output.png)
 
+## Risks
+
+**What the tool found:** `192.168.1.210` failed to log in 6 times in about 78 seconds, trying three different accounts (`admin`, `root` and `service`). Then it logged in successfully as `service`, 9 seconds after the last failure.
+
+**Why it matters:** A burst of failures followed by a success looks like someone guessing passwords until one worked. If that is what happened, the attacker now has access to the `service` account and can do whatever that account is allowed to do.
+
+**What a defender would do:**
+- Reset the password of the `service` account and sign out its active sessions.
+- Block or rate-limit `192.168.1.210` while the activity is investigated.
+- Check what the account did after 09:16:31.
+- Turn on multi-factor authentication and lock accounts after a number of failed attempts, so guessing stops working.
+
 ## Limitations
 
 Detection flags by IP address only, so a distributed attack across multiple IPs or a slow attack that stays under the rate threshold wouldn't be caught.
