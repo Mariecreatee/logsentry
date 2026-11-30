@@ -3,6 +3,7 @@
 2026-11-23 08:07:05 user=bob ip=192.168.1.23 status=SUCCESS
 2026-11-23 08:09:18 user=charlie ip=192.168.1.14 status=SUCCESS
 2026-11-23 08:11:42 user=guest ip=192.168.1.50 status=FAILED
+2026-11-23 08:12:18 user=marcus ip=192.168.1.160 status=FAILED
 2026-11-23 08:12:01 user=guest ip=192.168.1.50 status=FAILED
 2026-11-23 08:14:33 user=david ip=192.168.1.18 status=SUCCESS
 2026-11-23 08:15:59 user=admin ip=192.168.1.5 status=SUCCESS
@@ -11,8 +12,8 @@
 2026-11-23 08:21:03 user=frank ip=192.168.1.27 status=SUCCESS
 2026-11-23 08:23:19 user=grace ip=192.168.1.12 status=SUCCESS
 2026-11-23 08:25:44 user=admin ip=192.168.1.99 status=FAILED
-this line is garbage
 2026-11-23 08:25:49 user=admin ip=192.168.1.99 status=FAILED
+2026-11-23 08:26:41 user=marcus ip=192.168.1.160 status=FAILED
 2026-11-23 08:25:55 user=admin ip=192.168.1.99 status=FAILED
 2026-11-23 08:26:02 user=admin ip=192.168.1.99 status=FAILED
 2026-11-23 08:28:30 user=sarah ip=192.168.1.19 status=SUCCESS
@@ -21,6 +22,7 @@ this line is garbage
 2026-11-23 08:35:08 user=support ip=192.168.1.8 status=FAILED
 2026-11-23 08:35:39 user=support ip=192.168.1.8 status=SUCCESS
 2026-11-23 08:38:15 user=helen ip=192.168.1.41 status=SUCCESS
+2026-11-23 08:40:12 user=marcus ip=192.168.1.160 status=FAILED
 2026-11-23 08:40:52 user=ivan ip=192.168.1.22 status=FAILED
 2026-11-23 08:41:28 user=ivan ip=192.168.1.22 status=FAILED
 2026-11-23 08:42:04 user=ivan ip=192.168.1.22 status=SUCCESS
@@ -28,19 +30,27 @@ this line is garbage
 2026-11-23 08:47:19 user=guest ip=192.168.1.62 status=FAILED
 2026-11-23 08:49:50 user=kevin ip=192.168.1.29 status=SUCCESS
 2026-11-23 08:52:14 user=laura ip=192.168.1.33 status=SUCCESS
+2026-11-23 08:53:55 user=marcus ip=192.168.1.160 status=FAILED
 2026-11-23 08:55:01 user=monitor ip=192.168.1.4 status=SUCCESS
 2026-11-23 08:57:46 user=bob ip=192.168.1.23 status=SUCCESS
 2026-11-23 09:00:12 user=nathan ip=192.168.1.48 status=FAILED
 2026-11-23 09:01:05 user=nathan ip=192.168.1.48 status=SUCCESS
 2026-11-23 09:03:38 user=olivia ip=192.168.1.16 status=SUCCESS
 2026-11-23 09:06:21 user=guest ip=192.168.1.99 status=FAILED
+2026-11-23 09:06:19 user=marcus ip=192.168.1.160 status=FAILED
 2026-11-23 09:06:27 user=guest ip=192.168.1.99 status=FAILED
-2026-11-23 10:05:00 user=alice ip=192.168.1.10 status=SUCCESSFUL
 2026-11-23 09:06:34 user=root ip=192.168.1.99 status=FAILED
 2026-11-23 09:09:15 user=paul ip=192.168.1.37 status=SUCCESS
 2026-11-23 09:11:49 user=quinn ip=192.168.1.25 status=SUCCESS
 2026-11-23 09:14:02 user=rachel ip=192.168.1.11 status=FAILED
 2026-11-23 09:14:40 user=rachel ip=192.168.1.11 status=SUCCESS
+2026-11-23 09:15:04 user=admin ip=192.168.1.210 status=FAILED
+2026-11-23 09:15:19 user=admin ip=192.168.1.210 status=FAILED
+2026-11-23 09:15:48 user=root ip=192.168.1.210 status=FAILED
+2026-11-23 09:15:33 user=root ip=192.168.1.210 status=FAILED
+2026-11-23 09:16:07 user=service ip=192.168.1.210 status=FAILED
+2026-11-23 09:16:22 user=service ip=192.168.1.210 status=FAILED
+2026-11-23 09:16:31 user=service ip=192.168.1.210 status=SUCCESS
 2026-11-23 09:17:23 user=deploy ip=192.168.1.6 status=SUCCESS
 2026-11-23 09:20:09 user=sam ip=192.168.1.44 status=SUCCESS
 2026-11-23 09:22:55 user=tina ip=192.168.1.21 status=FAILED
@@ -48,18 +58,16 @@ this line is garbage
 2026-11-23 09:28:04 user=uma ip=192.168.1.39 status=SUCCESS
 2026-11-23 09:30:41 user=victor ip=192.168.1.53 status=FAILED
 2026-11-23 09:31:12 user=victor ip=192.168.1.53 status=SUCCESS
-2026-11-23 09:99:99 user= ip=not.an.ip status=MAYBE
 2026-11-23 09:34:29 user=wendy ip=192.168.1.17 status=SUCCESS
 2026-11-23 09:37:06 user=admin ip=192.168.1.5 status=SUCCESS
 2026-11-23 09:39:52 user=xavier ip=192.168.1.61 status=FAILED
 2026-11-23 09:42:19 user=yolanda ip=192.168.1.28 status=SUCCESS
 2026-11-23 09:45:03 user=zack ip=192.168.1.35 status=SUCCESS
-
 2026-11-23 09:47:48 user=guest ip=192.168.1.74 status=FAILED
 2026-11-23 09:50:15 user=alice ip=192.168.1.10 status=SUCCESS
 2026-11-23 09:53:30 user=backup ip=192.168.1.7 status=SUCCESS
 2026-11-23 09:56:11 user=david ip=192.168.1.18 status=FAILED
 2026-11-23 09:56:49 user=david ip=192.168.1.18 status=SUCCESS
-
 2026-11-23 09:59:22 user=sarah ip=192.168.1.19 status=SUCCESS
 2026-11-23 10:02:05 user=admin ip=192.168.1.5 status=SUCCESS
+2026-11-23 09:99:99 user=alice ip=192.168.1.10 status=FAILED
